@@ -1,0 +1,7 @@
+{
+  "name": "Aura - Your AI Bestie",
+  "description": "A proactive, voice-enabled AI companion that tracks your emotional well-being, initiates conversations based on past context, and generates insightful reports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
